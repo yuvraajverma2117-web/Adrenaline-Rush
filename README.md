@@ -25,3 +25,9 @@ wanna get the cheat code? dm [@Beaniebin](https://hackclub.enterprise.slack.com/
 
 the asset pack was downloaded form brackets Godot tutorial
 full license and credits are in `assets/brackeys_platformer_assets/LICENSE & CREDITS.txt`
+
+# tutorial credits
+sry I forgot to mention ,
+I took the tutorial from here -https://youtu.be/LOhfqjmasi0?si=ppwNglB0dYgQMnQj
+the extra things that I added are - own game levels (made by myself) yeah that's it
+I will add more though in some days till then bye bye
